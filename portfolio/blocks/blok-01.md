@@ -23,7 +23,7 @@ Průběžně jsem vázal na github.com s popisnými zprávami, abych se mohl vr�
 
 - Soubory `main.py` a `uloziste.py` na GitHubu
 - Data se ukládají do `data/zaznamy.txt`
-- Ukázka výstupu aplikace:
+- Ukázka výstupu střižné formy:
 
 ```
 === Sledování pitného režimu ===
