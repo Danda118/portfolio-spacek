@@ -2,8 +2,7 @@
 
 ## Cíl
 
-Chtěl jsem vytvořit aplikaci, která mi pomůže sledovat, kolik jsem ten den vypil vody. Aplikace se ptá na počet sklenic, zapisuje záznamy do souboru a na konci ukáže celkový příjem a zhodnotí, jestli jsem splnil doporučený denní limit.
-
+Vytvořit střižnou formu do lisu, udělat její 3D model a sestavu v Autodesk Inventoru, zpracovat technický výkres a vytvořit její reálnou napodobeninu ve 3D tiskárně.
 ---
 
 ## Postup
