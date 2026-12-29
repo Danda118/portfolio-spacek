@@ -15,7 +15,7 @@ Po dokončení náročných technických výkresů jsem vytvořil sestavu celé 
 
 Na závěr projektu jsem si připravil prezentaci v délce  minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
 
-Průběžně jsem commitoval na GitHub s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
+Průběžně jsem commitoval na github.com s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
 
 ---
 
