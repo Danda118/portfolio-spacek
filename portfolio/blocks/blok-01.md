@@ -1,4 +1,4 @@
-# Blok 1 – Konzolová aplikace (Python)
+# Blok 1 – střižná forma do lisu(Python)
 
 ## Cíl
 
