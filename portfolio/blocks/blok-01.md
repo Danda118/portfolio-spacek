@@ -7,15 +7,15 @@ Vytvořit střižnou formu do lisu, udělat její 3D model a sestavu v `Autodesk
 
 ## Postup
 
-Nejprve jsem si v rámci strojírenství vyhledal vhodný projekt. Při jeho výběru mi pomohl jeden ze zaměstnanců firmy, který mi následně poskytoval podporu a pomáhal mi vždy, když jsem si nevěděl rady.
+Nejprve jsem si v rámci strojírenství vyhledal vhodný `projekt`. Při jeho výběru mi pomohl jeden ze zaměstnanců firmy, který mi následně poskytoval podporu a pomáhal mi vždy, když jsem si nevěděl rady.
 
-Na projektu jsem začal pracovat modelováním v programu Autodesk Inventor. Následně jsem vyhledal potřebné výpočty pro stanovení střižné síly. K vytvořeným modelům jsem poté zpracoval technické výkresy, jejichž náročnost jsem bohužel podcenil, a zpětně si uvědomuji, že jsem na ně měl vyhradit více hodin.
+Na projektu jsem začal pracovat `modelováním` v programu Autodesk Inventor. Následně jsem vyhledal potřebné `výpočty` pro stanovení střižné síly. K vytvořeným modelům jsem poté zpracoval `technické výkresy`, jejichž náročnost jsem bohužel podcenil, a zpětně si uvědomuji, že jsem na ně měl vyhradit více hodin, ale naštěstí s `3D modelem` už jsem takovou práci jsem neměl.
 
-Po dokončení náročných technických výkresů jsem vytvořil sestavu celé střižné formy. Veškerou svou práci jsem následně zaznamenal na platformě GitHub, kde jsem popsal jednotlivé kroky projektu a zapsal si nové odborné pojmy, se kterými jsem se během práce setkal.
+Po dokončení náročných `technických výkresů` a `3D modelu` jsem vytvořil `sestavu celé střižné formy`. Veškerou svou práci jsem následně zaznamenal na platformě `GitHub`, kde jsem popsal jednotlivé kroky projektu a zapsal si nové odborné pojmy, se kterými jsem se během práce setkal.
 
-Na závěr projektu jsem si připravil prezentaci v délce  minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
+Na závěr projektu jsem si připravil `prezentaci` v délce  minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
 
-Průběžně jsem vázal na github.com s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
+Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
 
 ---
 
