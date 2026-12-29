@@ -1,4 +1,4 @@
-# Blok 1 – střižná forma do lisu(Python)
+# Blok 1 – střižná forma do lisu (Inventor)
 
 ## Cíl
 
