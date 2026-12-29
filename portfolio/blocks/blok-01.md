@@ -1,4 +1,4 @@
-# Blok 1 – střižná forma do lisu (Inventor)https://github.com/Danda118/portfolio-spacek/settings
+# Blok 1 – střižná forma do lisu (Inventor)
 
 ## Cíl
 
