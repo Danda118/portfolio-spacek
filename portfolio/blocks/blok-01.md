@@ -7,9 +7,13 @@ Vytvořit střižnou formu do lisu, udělat její 3D model a sestavu v Autodesk 
 
 ## Postup
 
-Nejdřív jsem si nakreslil na papír, co aplikace má umět – přidat záznam, zobrazit historii a vymazat dnešní data. Pak jsem začal programovat postupně: nejdřív funkci pro přidávání záznamu, pak čtení ze souboru a nakonec výpočet součtu.
+Nejprve jsem si v rámci strojírenství vyhledal vhodný projekt. Při jeho výběru mi pomohl jeden ze zaměstnanců firmy, který mi následně poskytoval podporu a pomáhal mi vždy, když jsem si nevěděl rady.
 
-Největší problém byl, když jsem zapomněl ošetřit případ, že soubor ještě neexistuje – program padal s `FileNotFoundError`. Vyřešil jsem to přes `try/except` a výchozí prázdný seznam.
+Na projektu jsem začal pracovat modelováním v programu Autodesk Inventor. Následně jsem vyhledal potřebné výpočty pro stanovení střižné síly. K vytvořeným modelům jsem poté zpracoval technické výkresy, jejichž náročnost jsem bohužel podcenil, a zpětně si uvědomuji, že jsem na ně měl vyhradit více hodin.
+
+Po dokončení náročných technických výkresů jsem vytvořil sestavu celé střižné formy. Veškerou svou práci jsem následně zaznamenal na platformě GitHub, kde jsem popsal jednotlivé kroky projektu a zapsal si nové odborné pojmy, se kterými jsem se během práce setkal.
+
+Na závěr projektu jsem si připravil prezentaci v délce  minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
 
 Průběžně jsem commitoval na GitHub s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
 
