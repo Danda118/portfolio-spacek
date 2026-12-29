@@ -46,7 +46,8 @@ Celkem: 5 sklenic (1.25 l) — doporučeno: 8 sklenic (2 l)
 
 ## Reflexe
 
-Aplikace funguje tak, jak jsem plánoval. Překvapilo mě, jak moc práce je jen ošetření špatných vstupů – myslel jsem, že to bude triviální, ale uživatel může zadat cokoli. Příště bych rovnou psal funkce kratší a více oddělené, protože funkce `zobraz_historii()` mi nakonec dělala víc věcí najednou a bylo těžší ji ladit. Verzování přes Git mi skutečně pomohlo – jednou jsem se vrátil o dva commity zpět, protože jsem rozbil načítání souboru.
+Práce v programu Inventor mě začala bavit více, než jsem očekával, a vlastně jsem nenašel nic, co by mě nebavilo. S problémy to však bylo jinak. Při modelování jsem žádné větší potíže neměl, ale při tvorbě technických výkresů jsem narazil na problém, kdy jsem si nebyl jistý, co všechno mám okótovat. Uvědomil jsem si, že jsem si na tvorbu technických výkresů měl vyhradit více času. Překvapilo mě, že všechny programy mají podobné principy ovládání. Hlavní věcí, kterou jsem se během projektu naučil, je správně si rozvrhnout čas a dokázat si samostatně naplánovat a vytvořit vlastní projekt.
+
 
 ---
 
