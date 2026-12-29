@@ -2,7 +2,7 @@
 
 ## Cíl
 
-Vytvořit střižnou formu do lisu, udělat její 3D model a sestavu v Autodesk Inventoru, zpracovat technický výkres a vytvořit její reálnou napodobeninu ve 3D tiskárně.
+Vytvořit střižnou formu do lisu, udělat její 3D model a sestavu v `Autodesk Inventoru`, zpracovat technický výkres a vytvořit její reálnou napodobeninu ve 3D tiskárně.
 ---
 
 ## Postup
