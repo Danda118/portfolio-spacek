@@ -25,8 +25,7 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 - Ukázka výstupu střižné formy:
 
 ```
-<img width="1820" height="1094" alt="image" src="https://github.com/user-attachments/assets/82913981-80c9-475d-b745-886a934d47df" />
-
+<img width="1676" height="1066" alt="image" src="https://github.com/user-attachments/assets/4aea94d7-1e04-4f6d-9ede-55d3303ab676" />
 ```
 
 ---
@@ -40,7 +39,7 @@ Práce v programu Inventor mě začala bavit více, než jsem očekával, a vlas
 
 ## Teoretické pozadí (stručně)
 
-Velkou část mého projektu tvořila práce v programu Inventor, ve kterém jsem se seznámil s funkcemi, jako jsou modelování, tvorba technických výkresů a sestav. K zapisování nových odborných pojmů a samotných výpočtů střižné síly jsem využíval aplikaci Canva. Samotná střižná forma se skládá z horní a dolní části, které společně slouží ke stříhání destiček. Střižná síla potřebná k jejich přestřižení činí 8 400 N.
+Velkou část mého projektu tvořila práce v programu Inventor, ve kterém jsem se seznámil s funkcemi, jako jsou modelování, tvorba technických výkresů a sestav. K zapisování nových odborných pojmů a samotných výpočtů střižné síly jsem využíval aplikaci Canva. Samotná střižná forma se skládá z horní a dolní části, které společně slouží ke stříhání destiček. Střižná síla potřebná k jejich přestřižení činí (8400 N).
 
 Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 
