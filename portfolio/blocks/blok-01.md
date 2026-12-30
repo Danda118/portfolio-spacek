@@ -20,9 +20,8 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 ---
 
 ## Výstupy
-
-- Soubory `main.py` a `uloziste.py` na GitHubu
-- Data se ukládají do `data/zaznamy.txt`
+- nové pojmy na GitHubu v `teorie-01.md`
+- výpočet jsem prováděl-https://canva.link/odb1
 - Ukázka výstupu střižné formy:
 
 ```
