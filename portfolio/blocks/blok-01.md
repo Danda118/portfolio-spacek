@@ -13,7 +13,7 @@ Na projektu jsem začal pracovat modelováním v programu Autodesk Inventor. Ná
 
 Po dokončení náročných technických výkresů a 3D modelu jsem vytvořil sestavu celé střižné formy. Veškerou svou práci jsem následně zaznamenal na platformě `GitHub`, kde jsem popsal jednotlivé kroky projektu a zapsal si nové odborné pojmy, se kterými jsem se během práce setkal.
 
-Na závěr projektu jsem si připravil prezentaci v délce  minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
+Na závěr projektu jsem si připravil prezentaci v délce 5 minut, ve které jsem představil nejen samotný projekt, ale také celý průběh jeho zpracování a svou cestu během jeho realizace.
 
 Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrátit k předchozí verzi, když jsem něco pokazil.
 
@@ -53,9 +53,9 @@ Práce v programu Inventor mě začala bavit více, než jsem očekával, a vlas
 
 ## Teoretické pozadí (stručně)
 
-V projektu jsem pracoval s funkcemi, výjimkami (`try/except`) a se soubory. Datové struktury jsem použil hlavně seznam (list) pro historii záznamů a slovník (dict) pro jeden záznam s časem a hodnotou. Kód je rozdělený do dvou modulů – `main.py` řídí tok programu, `uloziste.py` se stará o čtení a zápis dat. Verzování jsem dělal přes Git a repozitář je na GitHubu.
+Velkou část mého projektu tvořila práce v programu Inventor, ve kterém jsem se seznámil s funkcemi, jako jsou modelování, tvorba technických výkresů a sestav. K zapisování nových odborných pojmů a samotných výpočtů střižné síly jsem využíval aplikaci Canva. Samotná střižná forma se skládá z horní a dolní části, které společně slouží ke stříhání destiček. Střižná síla potřebná k jejich přestřižení činí 8 400 N.
 
-Podrobnější vysvětlení pojmů je v souboru `teorie.md`.
+Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 
 ---
 
