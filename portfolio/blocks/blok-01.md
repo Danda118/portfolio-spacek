@@ -25,20 +25,8 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 - Ukázka výstupu střižné formy:
 
 ```
-=== Sledování pitného režimu ===
-1) Přidat záznam
-2) Zobrazit historii
-3) Konec
+<img width="1820" height="1094" alt="image" src="https://github.com/user-attachments/assets/82913981-80c9-475d-b745-886a934d47df" />
 
-Volba: 1
-Počet sklenic: 3
-Uloženo. Celkem dnes: 3 sklenice (0.75 l)
-
-Volba: 2
---- Historie ---
-14:32  3 sklenice
-15:48  2 sklenice
-Celkem: 5 sklenic (1.25 l) — doporučeno: 8 sklenic (2 l)
 ```
 
 ---
