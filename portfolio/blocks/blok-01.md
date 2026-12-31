@@ -47,4 +47,4 @@ Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 
 ## Zdroje
 
-- [https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide)-Zde získám všechny nové zkušenosti v Inventoru.
+- (https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide) - Zde získám všechny nové zkušenosti v Inventoru.
