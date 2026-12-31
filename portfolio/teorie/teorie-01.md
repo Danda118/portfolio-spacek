@@ -1,8 +1,8 @@
-# Teorie – Blok 1: Konzolová aplikace (Python)
+# Teorie – Blok 1: střižná forma do lisu (Inventor)
 
 ## Co jsem se naučil
 
-V tomto bloku jsem poprvé psal větší program rozdělený do více souborů. Pochopil jsem, proč se kód dělí do funkcí a modulů – když jsem měl vše v jednom souboru, začalo být velmi těžké se v tom orientovat.
+Za mě jsem se nejvíce naučil tvořit technické výkresy, ve kterých jsem dokázal správně okótovat strany, díry a samozřejmě také osy děr. Největší radost mi ale udělalo to, že jsem se naučil vyplňovat popisové pole.
 
 ---
 
