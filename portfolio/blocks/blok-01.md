@@ -47,6 +47,4 @@ Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 
 ## Zdroje
 
-- [https://docs.python.org/3/](https://docs.python.org/3/) – dokumentace Pythonu, hlavně sekce o souborech a výjimkách
-- [https://realpython.com/python-exceptions/](https://realpython.com/python-exceptions/) – článek o ošetření výjimek, pomohl mi pochopit rozdíl mezi `except Exception` a konkrétními typy
-- Ukázky z hodin – vzor pro strukturu modulu s funkcemi
+- [https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide)-Zde získám všechny nové zkušenosti v Inventoru.
