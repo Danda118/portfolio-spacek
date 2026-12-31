@@ -32,7 +32,7 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 
 ## Reflexe
 
-Práce v programu Inventor mě začala bavit více, než jsem očekával, a vlastně jsem nenašel nic, co by mě nebavilo. S problémy to však bylo jinak. Při modelování jsem žádné větší potíže neměl, ale při tvorbě technických výkresů jsem narazil na problém, kdy jsem si nebyl jistý, co všechno mám okótovat. Uvědomil jsem si, že jsem si na tvorbu technických výkresů měl vyhradit více času. Překvapilo mě, že všechny programy mají podobné principy ovládání. Hlavní věcí, kterou jsem se během projektu naučil, je správně si rozvrhnout čas a dokázat si samostatně naplánovat a vytvořit vlastní projekt.
+Práce v programu Inventor mě začala bavit více, než jsem očekával, a vlastně jsem nenašel nic, co by mě nebavilo. S problémy to však bylo jinak. Při modelování jsem žádné větší potíže neměl, ale při tvorbě technických v,,,ýkresů jsem narazil na problém, kdy jsem si nebyl jistý, co všechno mám okótovat. Uvědomil jsem si, že jsem si na tvorbu technických výkresů měl vyhradit více času. Překvapilo mě, že všechny programy mají podobné principy ovládání. Hlavní věcí, kterou jsem se během projektu naučil, je správně si rozvrhnout čas a dokázat si samostatně naplánovat a vytvořit vlastní projekt.
 
 
 ---
@@ -48,4 +48,5 @@ Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 ## Zdroje
 
 - (https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide) - Zde získám všechny nové zkušenosti v Inventoru.
-- 
+- kniha (Strojírenská technologie) - Zde jsem získal základní informace o obrábění, svařování, tepelných úpravách a atd., ale nalezneme tam i technologie a nářadí naších i zahraničních dílen.
+- (https://hradebni.sharepoint.com/:b:/s/L1.Avoddostrojrenstv-samostatnprce/IQA0FJx6cV5OSqMoAE8XsWR5AcvFTZiEm-ah2brLwo7FGa0?e=Pwv6UX) - Dost často jsem i hledal v prezentacích z Univerzit, třeba v této jsem zjistil jak správně zapisovat do popisového pole v technických výkresech.
