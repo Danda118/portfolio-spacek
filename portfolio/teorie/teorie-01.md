@@ -18,7 +18,7 @@ Modelování v programu Autodesk Inventor funguje na principu vytváření trojr
 V technickém výkresu musíme nejprve vložit potřebné pohledy na součástku, například přední, boční a horní pohled. Poté musíme součástku správně okótovat, tedy doplnit všechny důležité rozměry, jako jsou délky, šířky, výšky a průměry otvorů. Dále je potřeba doplnit osy a středové čáry, případně řezy a detaily, které zobrazují vnitřní části součástky. Do výkresu také vyplníme popisové pole
 
 
-https://hradebni-my.sharepoint.com/:b:/g/personal/la2604_hradebni_cz/IQDPMMp8K6qlTYRonfT2VXs_AT5tOZZppTfZO9lJ7ye7T6Y?e=ZPnbyj - Zde ukazuji jeden z mých technických výkresů, které jsem dělal toto pololetí.
+(https://hradebni-my.sharepoint.com/:b:/g/personal/la2604_hradebni_cz/IQDPMMp8K6qlTYRonfT2VXs_AT5tOZZppTfZO9lJ7ye7T6Y?e=ZPnbyj) - Zde ukazuji jeden z mých technických výkresů, které jsem dělal toto pololetí.
 
 ---
 
