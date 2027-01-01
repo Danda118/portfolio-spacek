@@ -6,7 +6,7 @@ Za mě jsem se nejvíce naučil tvořit technické výkresy, ve kterých jsem do
 
 ---
 
-## Jak funguje struktura programu
+## Jak funguje modelovaní v Inventoru
 
 Python program se spouští od shora dolů. Funkce se nejdřív definují (blok `def`), ale nespustí se, dokud je někdo nezavolá. Proto je zvykem mít na konci souboru podmínku:
 
