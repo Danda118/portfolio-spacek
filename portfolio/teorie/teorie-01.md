@@ -19,6 +19,7 @@ V technickém výkresu musíme nejprve vložit potřebné pohledy na součástku
 
 
 https://hradebni-my.sharepoint.com/:b:/g/personal/la2604_hradebni_cz/IQDPMMp8K6qlTYRonfT2VXs_AT5tOZZppTfZO9lJ7ye7T6Y?e=ZPnbyj - Zde ukazuji jeden z mých technických výkresů, které jsem dělal toto pololetí.
+
 ---
 
 ## Výjimky
