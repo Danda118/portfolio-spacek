@@ -24,16 +24,7 @@ V technickém výkresu musíme nejprve vložit potřebné pohledy na součástku
 
 ## Popisové pole
 
-Výjimka je chyba, která nastane za běhu programu. Python ji „vyhodí" a pokud ji nezachytíme, program spadne. Pomocí `try/except` ji zachytíme a reagujeme:
-
-```python
-try:
-    hodnota = int(input("Zadej číslo: "))
-except ValueError:
-    print("To není číslo.")
-```
-
-Naučil jsem se, že je lepší zachytávat konkrétní typy výjimek (`ValueError`, `FileNotFoundError`) než obecné `except Exception`, protože obecné zachytí i chyby, které bychom raději viděli.
+Popisové pole je tabulka, která se nachází v pravém dolním rohu technického výkresu. Slouží k uvedení základních informací o zobrazované součástce. Najdeme v něm název součástky, jméno autora výkresu, datum vytvoření, použité měřítko, hmotnost, materiál a číslo výkresu. Tyto údaje pomáhají při orientaci ve výkresu a při následné výrobě součástky.
 
 ---
 
