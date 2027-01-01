@@ -22,7 +22,7 @@ V technickém výkresu musíme nejprve vložit potřebné pohledy na součástku
 
 ---
 
-## popisové pole
+## Popisové pole
 
 Výjimka je chyba, která nastane za běhu programu. Python ji „vyhodí" a pokud ji nezachytíme, program spadne. Pomocí `try/except` ji zachytíme a reagujeme:
 
