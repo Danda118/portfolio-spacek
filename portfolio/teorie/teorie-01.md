@@ -13,7 +13,7 @@ Modelování v programu Autodesk Inventor funguje na principu vytváření trojr
 
 ---
 
-## Práce se soubory
+## Práce s technickými výkresi
 
 Soubory se v Pythonu otevírají přes `open()`. Doporučený způsob je použít kontextový manažer `with`, který soubor automaticky zavře i při chybě:
 
