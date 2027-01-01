@@ -8,15 +8,7 @@ Za mě jsem se nejvíce naučil tvořit technické výkresy, ve kterých jsem do
 
 ## Jak funguje modelovaní v Inventoru
 
-Python program se spouští od shora dolů. Funkce se nejdřív definují (blok `def`), ale nespustí se, dokud je někdo nezavolá. Proto je zvykem mít na konci souboru podmínku:
-
-```python
-if __name__ == "__main__":
-    main()
-```
-
-Tato podmínka zajistí, že `main()` se spustí jen při přímém spuštění souboru, ne při importu z jiného modulu. Přišlo mi to ze začátku divné, ale dává to smysl – modul může být jak spustitelný program, tak knihovna pro ostatní.
-
+Modelování v programu Autodesk Inventor funguje na principu vytváření trojrozměrných (3D) modelů součástek. Nejprve se vytvoří základní tvar součástky, který se následně upravuje pomocí různých funkcí, jako je vytváření otvorů, zaoblování hran, zkosení nebo vytváření drážek. Program umožňuje modelovat jednoduché i složitější součástky podle přesných rozměrů. Velkou výhodou Inventoru je parametrické modelování, díky kterému lze kdykoliv změnit rozměry součástky, aniž by se musela vytvářet celá znovu. Z vytvořeného 3D modelu lze také vytvořit technický výkres, který obsahuje potřebné pohledy, řezy a rozměry pro výrobu součástky.
 ---
 
 ## Práce se soubory
