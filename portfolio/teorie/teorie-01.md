@@ -15,15 +15,10 @@ Modelování v programu Autodesk Inventor funguje na principu vytváření trojr
 
 ## Práce s technickými výkresy
 
-Soubory se v Pythonu otevírají přes `open()`. Doporučený způsob je použít kontextový manažer `with`, který soubor automaticky zavře i při chybě:
+V technickém výkresu musíme nejprve vložit potřebné pohledy na součástku, například přední, boční a horní pohled. Poté musíme součástku správně okótovat, tedy doplnit všechny důležité rozměry, jako jsou délky, šířky, výšky a průměry otvorů. Dále je potřeba doplnit osy a středové čáry, případně řezy a detaily, které zobrazují vnitřní části součástky. Do výkresu také vyplníme popisové pole
 
-```python
-with open("data.txt", "r", encoding="utf-8") as f:
-    obsah = f.readlines()
-```
 
-Módy otevření: `"r"` = čtení, `"w"` = zápis (přepíše), `"a"` = přidání na konec. Vždy uvádím `encoding="utf-8"`, jinak mohou nastat problémy s diakritikou.
-
+https://hradebni-my.sharepoint.com/:b:/g/personal/la2604_hradebni_cz/IQDPMMp8K6qlTYRonfT2VXs_AT5tOZZppTfZO9lJ7ye7T6Y?e=ZPnbyj - Zde ukazuji jeden z mých technických výkresů, které jsem dělal toto pololetí.
 ---
 
 ## Výjimky
