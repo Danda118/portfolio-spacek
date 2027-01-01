@@ -9,6 +9,8 @@ Za mě jsem se nejvíce naučil tvořit technické výkresy, ve kterých jsem do
 ## Jak funguje modelovaní v Inventoru
 
 Modelování v programu Autodesk Inventor funguje na principu vytváření trojrozměrných (3D) modelů součástek. Nejprve se vytvoří základní tvar součástky, který se následně upravuje pomocí různých funkcí, jako je vytváření otvorů, zaoblování hran, zkosení nebo vytváření drážek. Program umožňuje modelovat jednoduché i složitější součástky podle přesných rozměrů. Velkou výhodou Inventoru je parametrické modelování, díky kterému lze kdykoliv změnit rozměry součástky, aniž by se musela vytvářet celá znovu. Z vytvořeného 3D modelu lze také vytvořit technický výkres, který obsahuje potřebné pohledy, řezy a rozměry pro výrobu součástky.
+
+
 ---
 
 ## Práce se soubory
