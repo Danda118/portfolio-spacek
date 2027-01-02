@@ -21,7 +21,7 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 
 ## Výstupy
 - nové pojmy na GitHubu v `teorie-01.md`
-- výpočet jsem prováděl-https://canva.link/odb1
+- výpočet jsem prováděl - [https://canva.link/odb1)
 - Ukázka výstupu střižné formy:
 
 <img width="1672" height="1006" alt="image" src="https://github.com/user-attachments/assets/586071b4-07d7-44bb-bd39-f75dcfd59886" />
@@ -45,6 +45,6 @@ Podrobnější vysvětlení pojmů je v souboru `teorie-01.md`.
 
 ## Zdroje
 
-- (https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide) - Zde získám všechny nové zkušenosti v Inventoru.
+- [https://www.autodesk.com/learn/ondemand/curated/inventor-quick-start-guide) - Zde získám všechny nové zkušenosti v Inventoru.
 - kniha (Strojírenská technologie) - Zde jsem získal základní informace o obrábění, svařování, tepelných úpravách a atd., ale nalezneme tam i technologie a nářadí naších i zahraničních dílen.
-- (https://hradebni.sharepoint.com/:b:/s/L1.Avoddostrojrenstv-samostatnprce/IQA0FJx6cV5OSqMoAE8XsWR5AcvFTZiEm-ah2brLwo7FGa0?e=Pwv6UX) - Dost často jsem i hledal v prezentacích z Univerzit, třeba v této jsem zjistil jak správně zapisovat do popisového pole v technických výkresech.
+- [https://hradebni.sharepoint.com/:b:/s/L1.Avoddostrojrenstv-samostatnprce/IQA0FJx6cV5OSqMoAE8XsWR5AcvFTZiEm-ah2brLwo7FGa0?e=Pwv6UX) - Dost často jsem i hledal v prezentacích z Univerzit, třeba v této jsem zjistil jak správně zapisovat do popisového pole v technických výkresech.
