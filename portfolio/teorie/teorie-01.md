@@ -32,7 +32,8 @@ Popisové pole je tabulka, která se nachází v pravém dolním rohu technické
 
 Sestava modelu v programu Autodesk Inventor znamená propojení několika jednotlivých 3D součástek do jednoho celku, který představuje výsledný výrobek nebo zařízení. Při vytváření soustavy musíme jednotlivé součástky vložit do společného prostředí a správně nastavit jejich polohu a vzájemné spojení. Součástí práce je také kontrola, zda do sebe jednotlivé díly správně zapadají a zda se mohou požadovaným způsobem pohybovat. Sestava modelu nám umožňuje zobrazit, jak bude výsledný výrobek vypadat a jak budou jeho jednotlivé části spolupracovat.
 
-(file:///C:/Users/space/Downloads/CELA%20SESTAVA%20FORMY.pdf) - Ukázka sestavy z `block-01.md`
+
+(<img width="1672" height="1006" alt="image" src="https://github.com/user-attachments/assets/586071b4-07d7-44bb-bd39-f75dcfd59886" />) - Ukázka sestavy z `block-01.md`
 
 ---
 
