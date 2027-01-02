@@ -24,9 +24,7 @@ Průběžně jsem vázal na `GitHub` s popisnými zprávami, abych se mohl vrát
 - výpočet jsem prováděl-https://canva.link/odb1
 - Ukázka výstupu střižné formy:
 
-```
-<img width="1676" height="1066" alt="image" src="https://github.com/user-attachments/assets/4aea94d7-1e04-4f6d-9ede-55d3303ab676" />
-```
+<img width="1672" height="1006" alt="image" src="https://github.com/user-attachments/assets/586071b4-07d7-44bb-bd39-f75dcfd59886" />
 
 ---
 
