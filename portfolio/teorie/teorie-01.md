@@ -85,6 +85,6 @@ Webová platforma pro ukládání a sdílení Git repozitářů. Umožňuje při
 
 ## Zdroje
 
-- [https://docs.python.org/3/tutorial/errors.html](https://docs.python.org/3/tutorial/errors.html) – výjimky v Pythonu
+- [https://hradebni.sharepoint.com/:b:/s/L1.Avoddostrojrenstv-samostatnprce/IQA0FJx6cV5OSqMoAE8XsWR5AcvFTZiEm-ah2brLwo7FGa0?e=Pwv6UX) - Dost často jsem i hledal v prezentacích z Univerzit, třeba v této jsem zjistil jak funguje a co znamená Technický výkres a popisové pole.
 - [https://docs.python.org/3/tutorial/inputoutput.html](https://docs.python.org/3/tutorial/inputoutput.html) – práce se soubory
 - Chat gpt - Zde jsem hledal informace, které jsem nikde jinde nenašel.
