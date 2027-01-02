@@ -30,21 +30,7 @@ Popisové pole je tabulka, která se nachází v pravém dolním rohu technické
 
 ## Soustava modelu v Inventoru
 
-Když jsem rozdělil kód do dvou souborů, musel jsem se naučit import. V `main.py` stačí napsat:
-
-```python
-import uloziste
-uloziste.uloz_zaznam(data)
-```
-
-nebo
-
-```python
-from uloziste import uloz_zaznam
-uloz_zaznam(data)
-```
-
-Druhý způsob je kratší, ale při více importech z různých modulů může být matoucí, odkud funkce pochází.
+Soustava modelu v programu Autodesk Inventor znamená propojení několika jednotlivých 3D součástek do jednoho celku, který představuje výsledný výrobek nebo zařízení. Při vytváření soustavy musíme jednotlivé součástky vložit do společného prostředí a správně nastavit jejich polohu a vzájemné spojení. Součástí práce je také kontrola, zda do sebe jednotlivé díly správně zapadají a zda se mohou požadovaným způsobem pohybovat. Soustava modelu nám umožňuje zobrazit, jak bude výsledný výrobek vypadat a jak budou jeho jednotlivé části spolupracovat.
 
 ---
 
