@@ -28,7 +28,7 @@ Popisové pole je tabulka, která se nachází v pravém dolním rohu technické
 
 ---
 
-## Moduly a import
+## Soustava modelu v Inventoru
 
 Když jsem rozdělil kód do dvou souborů, musel jsem se naučit import. V `main.py` stačí napsat:
 
