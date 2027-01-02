@@ -46,13 +46,13 @@ Pojmy, které jsem se naučil během tohoto bloku a vlastními slovy vysvětlím
 
 ---
 
-**Algoritmus**
-Přesný postup řešení nějakého problému. Musí mít jasný začátek, konec a každý krok musí být jednoznačný. Například postup pro výpočet průměru: sečti čísla, vyděl počtem prvků.
+**Kóta**
+údaj v technickém výkresu, který určuje přesný rozměr součástky, například její délku, šířku, výšku nebo průměr otvoru. Slouží k tomu, aby bylo jasné, jak velká má součástka být.
 
 ---
 
-**Funkce**
-Pojmenovaný blok kódu, který dělá jednu konkrétní věc. Zavolám ji jménem a může mi vrátit výsledek přes `return`. Funkce jsem použil proto, abych stejný kód nemusel psát vícekrát.
+**Osy děr**
+jsou tenké čerchované čáry, které označují střed a polohu otvorů v součástce. Pomáhají při správném zakreslení, kótování a výrobě otvorů.
 
 ---
 
