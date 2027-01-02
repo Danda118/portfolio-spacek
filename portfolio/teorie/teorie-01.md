@@ -47,55 +47,37 @@ Pojmy, které jsem se naučil během tohoto bloku a vlastními slovy vysvětlím
 ---
 
 **Kóta**
-údaj v technickém výkresu, který určuje přesný rozměr součástky, například její délku, šířku, výšku nebo průměr otvoru. Slouží k tomu, aby bylo jasné, jak velká má součástka být.
+Údaj v technickém výkresu, který určuje přesný rozměr součástky, například její délku, šířku, výšku nebo průměr otvoru. Slouží k tomu, aby bylo jasné, jak velká má součástka být.
 
 ---
 
 **Osy děr**
-jsou tenké čerchované čáry, které označují střed a polohu otvorů v součástce. Pomáhají při správném zakreslení, kótování a výrobě otvorů.
+Jsou tenké čerchované čáry, které označují střed a polohu otvorů v součástce. Pomáhají při správném zakreslení, kótování a výrobě otvorů.
 
 ---
 
-**Parametr**
-Vstup funkce – proměnná, kterou funkci předám při volání. Funkce `vypocitej_soucet(cisla)` má parametr `cisla`. Rozdíl oproti běžné proměnné je v tom, že parametr existuje jen uvnitř funkce.
+**Technologie ve strojírenství**
+Jsou postupy používané při výrobě a úpravě součástek. Patří sem například vrtání, frézování, soustružení, svařování a broušení.
 
 ---
 
-**Návratová hodnota**
-To, co funkce vrátí přes `return`. Nemusí to být číslo – může to být seznam, slovník nebo `None` (nic). Pokud funkce nemá `return`, vrací automaticky `None`.
+**Náčrt(Inventor)**
+Základní 2D kresba součástky, ze které se následně vytváří 3D model v Inventoru.
 
 ---
 
-**List (seznam)**
-Datová struktura pro ukládání více hodnot za sebou. Píše se do hranatých závorek: `[1, 2, 3]`. Prvky mohou být různého typu. Přistupuji k nim přes index začínající od nuly: `seznam[0]` je první prvek.
-
+**Tolerance**
+Povolená odchylka od předepsaného rozměru součástky. Určuje, o kolik se může skutečný rozměr lišit od požadovaného.
 ---
 
-**Dictionary (slovník)**
-Datová struktura ukládající páry klíč–hodnota. Píše se do složených závorek: `{"jmeno": "Kamil", "vek": 17}`. Na rozdíl od listu nepřistupuji přes číselný index, ale přes klíč: `zaznam["jmeno"]`.
-
+**Obrábění**
+Je způsob úpravy materiálu, při kterém se odebírá přebytečný materiál, aby součástka získala požadovaný tvar a rozměry.
 ---
 
-**Výjimka (Exception)**
-Chyba, která nastane za běhu programu – například dělení nulou nebo zadání textu místo čísla. Pokud ji nezachytím, program spadne s chybovou hláškou. Zachytávám ji přes `try/except`.
+**Řez(Inventoru)**
+zobrazení součástky, jako by byla pomyslně rozříznutá. Slouží k zobrazení vnitřních částí, například otvorů a dutin, které nejsou zvenku vidět.
 
 ---
-
-**Modul**
-Soubor s Pythonem kódem (`.py`), který obsahuje funkce nebo proměnné určené pro použití jinde. Importuji ho přes `import nazev_modulu`. Výhoda je, že logicky oddělím části programu do samostatných souborů.
-
----
-
-**Git**
-Nástroj pro verzování kódu – sleduje historii změn v souborech. Každá uložená verze se nazývá commit. Díky Gitu jsem se mohl vrátit k předchozí funkční verzi, když jsem něco pokazil.
-
----
-
-**Commit**
-Jeden „snímek" stavu projektu uložený v Gitu. Každý commit má zprávu popisující, co se změnilo. Správná zpráva říká co a proč, ne jen „oprava" nebo „update".
-
----
-
 **GitHub**
 Webová platforma pro ukládání a sdílení Git repozitářů. Umožňuje přistupovat ke kódu odkudkoli a sdílet ho s ostatními.
 
