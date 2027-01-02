@@ -87,4 +87,4 @@ Webová platforma pro ukládání a sdílení Git repozitářů. Umožňuje při
 
 - [https://docs.python.org/3/tutorial/errors.html](https://docs.python.org/3/tutorial/errors.html) – výjimky v Pythonu
 - [https://docs.python.org/3/tutorial/inputoutput.html](https://docs.python.org/3/tutorial/inputoutput.html) – práce se soubory
-- [https://git-scm.com/doc](https://git-scm.com/doc) – Git dokumentace
+- Chat gpt - Zde jsem hledal informace, které jsem nikde jinde nenašel.
